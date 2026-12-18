@@ -40,8 +40,8 @@ svg,img{display:block;max-width:100%}
 .index{color:var(--red);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .hero h1{font-size:clamp(50px,7.7vw,125px);font-weight:900;line-height:.91;letter-spacing:normal;font-kerning:normal;margin:19px 0 25px}
 .hero h1 .headline-red{display:inline-block;color:var(--red)}
-.hero h1 .headline-line{white-space:nowrap}
-.hero h1 .headline-letter{display:inline-block;margin-inline-end:var(--pair-gap,0em)}
+.hero h1 .headline-line,.contact h2 .headline-line{white-space:nowrap}
+.hero h1 .headline-letter,.contact h2 .headline-letter{display:inline-block;margin-inline-end:var(--pair-gap,0em)}
 .intro{max-width:38ch;text-wrap:pretty;font-size:clamp(16px,1.58vw,22px);line-height:1.47;margin-bottom:28px}
 .intro a{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--red);text-decoration-thickness:1px}
 .solid{display:inline-flex;align-items:center;gap:16px;justify-content:space-between;min-height:49px;padding:12px 16px;color:white;background:var(--red);font-weight:700;font-size:14px}
@@ -341,7 +341,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 </section>
 <section class="contact" id="contacts" aria-labelledby="contact-title">
 <div class="shell contact-inner">
-<div class="contact-heading"><p class="index">05 / КОНТАКТЫ</p><h2 id="contact-title">Учись<br>рисовать</h2></div>
+<div class="contact-heading"><p class="index">05 / КОНТАКТЫ</p><h2 id="contact-title" aria-label="Учись рисовать"><span class="headline-line"><span class="headline-letter" style="--pair-gap:-0.0081em">У</span><span class="headline-letter" style="--pair-gap:-0.0606em">Ч</span><span class="headline-letter" style="--pair-gap:-0.0548em">И</span><span class="headline-letter" style="--pair-gap:-0.0422em">С</span><span class="headline-letter">Ь</span></span><br><span class="headline-line"><span class="headline-letter" style="--pair-gap:-0.047em">Р</span><span class="headline-letter" style="--pair-gap:-0.0548em">И</span><span class="headline-letter" style="--pair-gap:-0.0442em">С</span><span class="headline-letter" style="--pair-gap:-0.0558em">О</span><span class="headline-letter" style="--pair-gap:-0.0582em">В</span><span class="headline-letter" style="--pair-gap:-0.1782em">А</span><span class="headline-letter" style="--pair-gap:-0.0248em">Т</span><span class="headline-letter">Ь</span></span></h2></div>
 <div class="contact-details"><p>Звенигород, ул. Фрунзе, 29, первый этаж</p><p class="contact-help">Вход со стороны улицы Красная Гора.</p><p class="inquiry-context" id="inquiry-context" tabindex="-1" hidden></p><p class="contact-help">По телефону можно уточнить, есть ли место в группе и как записаться на первое занятие.</p><div class="phone-row"><a id="phone" href="tel:+79299656055" aria-label="Позвонить в студию: +7 (929) 965-60-55">+7 (929) 965-60-55</a><button type="button" id="copy" hidden>Скопировать</button></div><p id="copy-status" role="status"></p></div>
 </div>
 </section>
