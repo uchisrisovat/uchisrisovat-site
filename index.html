@@ -169,6 +169,19 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 @media(max-width:940px){.header-inner{min-height:65px;flex-wrap:wrap;gap:10px}.menu-button:not([hidden]){display:inline-flex;align-items:center}.primary{width:100%;flex-wrap:wrap;gap:2px 15px;padding-bottom:10px}.primary:not(.is-open).js-menu{display:none}.primary .header-contact{border:0;padding-inline:0}}
 @media(max-width:690px){.philosophy,.format-grid{grid-template-columns:1fr;gap:24px}}
 @media print{.philosophy article>p:last-child,.composition-more p{color:black}}
+
+.programs,.program{scroll-margin-top:100px}
+.programs>.example-label{font-size:12px}
+.program-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px)}
+.program{border-top:1px solid #625f59;padding-top:14px;min-width:0}
+.program h4{margin:0 0 14px;font-size:clamp(22px,2.7vw,36px);line-height:1.08;letter-spacing:-.04em}
+.program h4 span{color:var(--accent);font-size:.64em;letter-spacing:0}
+.program dl{margin:0}
+.program dl>div{border-top:1px solid #625f59;padding-block:11px}
+.program dt{font-weight:750;margin:0 0 2px}
+.program dd{margin:0;color:#e3e1dc;font-size:15px;line-height:1.5}
+@media(max-width:760px){.program-grid{grid-template-columns:1fr;gap:22px}.program dd{max-width:65ch}}
+@media print{.program dd{color:black}.program dl>div{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -219,25 +232,33 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 </div>
 <details class="composition-more">
 <summary>Подробнее о композиции</summary>
-<p>Композиция помогает решить, куда зритель посмотрит сначала и как его взгляд пойдёт дальше. Мы выбираем главное, сравниваем большие и малые пятна, ищем ритм и проверяем, как цвет и тон работают на замысел. Одно и то же задание может привести к совершенно разным работам: это видно на примере «Леса» ниже.</p>
+<p>Композиция помогает решить, куда зритель посмотрит сначала и как его взгляд пойдёт дальше. Мы выбираем главное, сравниваем большие и малые пятна, ищем ритм и проверяем, как цвет и тон работают на замысел. Даже с одной темой можно найти разные решения, если менять масштаб, ритм или расположение форм.</p>
 </details>
-<p class="index example-label">ПРИМЕРЫ С ЗАНЯТИЙ</p>
-<figure class="study">
-<div class="study-frame">
-<svg viewBox="0 0 180 130" aria-hidden="true"><circle cx="90" cy="64" r="44"/><path class="guide" d="M29 64H151M90 10V118"/><path class="accent" d="M46 64H134M90 20V108"/></svg><strong>01 / Построение</strong><span>Проверяем силуэт и пропорции.</span>
+<section class="programs" id="lesson-examples" aria-labelledby="lesson-examples-title">
+<h3 class="index example-label" id="lesson-examples-title">Примеры с занятий</h3>
+<div class="program-grid">
+<article class="program" id="drawing-program" aria-labelledby="drawing-program-title">
+<h4 id="drawing-program-title"><span>01 /</span> Рисунок</h4>
+<dl><div><dt>Начальный уровень</dt><dd>Рисуем простые гипсовые предметы. Учимся видеть пропорции, строить форму и передавать объём светотенью.</dd></div>
+<div><dt>Средний уровень</dt><dd>Рисуем натюрморты. Собираем несколько предметов в одну постановку и передаём пространство между ними.</dd></div>
+<div><dt>Продвинутый уровень</dt><dd>Рисуем гипсовые головы и детали головы Давида. Разбираем строение и пропорции лица.</dd></div>
+<div><dt>Углублённый уровень</dt><dd>Рисуем с живой натуры. Учимся передавать характер модели и сохранять цельность рисунка.</dd></div></dl>
+</article>
+<article class="program" id="painting-program" aria-labelledby="painting-program-title">
+<h4 id="painting-program-title"><span>02 /</span> Живопись</h4>
+<dl><div><dt>Начальный уровень</dt><dd>Пишем простые гипсовые предметы. Сравниваем тон и цвет на свету и в тени.</dd></div>
+<div><dt>Средний уровень</dt><dd>Пишем натюрморты. Ищем цветовые отношения между предметами и объединяем их общим колоритом.</dd></div>
+<div><dt>Продвинутый уровень</dt><dd>Пишем гипсовые головы и детали головы Давида. Передаём поворот формы цветом и тоном.</dd></div>
+<div><dt>Углублённый уровень</dt><dd>Пишем с живой натуры. Передаём цветовые отношения в условиях конкретного освещения.</dd></div></dl>
+</article>
+<article class="program" id="composition-program" aria-labelledby="composition-program-title">
+<h4 id="composition-program-title"><span>03 /</span> Композиция</h4>
+<dl><div><dt>Начальный уровень</dt><dd>Знакомимся с оверлеппингом: накладываем формы друг на друга, чтобы показать, что ближе, а что дальше.</dd></div>
+<div><dt>Средний уровень</dt><dd>Разбираем работы мастеров XX века, знакомимся с кубизмом и фовизмом. Делаем быстрые эскизы и ищем разные решения одной композиции с помощью линии и пятна.</dd></div>
+<div><dt>Продвинутый уровень</dt><dd>Работаем с абстрактной и интерьерной живописью. Развиваем авторские идеи от первых эскизов до законченной работы.</dd></div></dl>
+</article>
 </div>
-<div class="study-frame">
-<svg viewBox="0 0 180 130" aria-hidden="true"><circle cx="90" cy="64" r="44"/><ellipse class="guide" cx="90" cy="64" rx="43" ry="17" transform="rotate(-36 90 64)"/><path class="accent" d="M66 27C63 50 89 92 126 90M51 18l14 14m-19-4 5-10 10-1"/></svg><strong>02 / Свет и тень</strong><span>Находим границу между ними.</span>
-</div>
-<div class="study-frame">
-<svg viewBox="0 0 180 130" aria-hidden="true"><defs><radialGradient id="tone" cx=".32" cy=".28" r=".72"><stop stop-color="#f7f6f2"/><stop offset=".48" stop-color="#bbb6af"/><stop offset=".86" stop-color="#272726"/><stop offset="1" stop-color="#4f4e4b"/></radialGradient></defs><ellipse cx="112" cy="107" rx="47" ry="9" style="fill:#555;stroke:none"/><circle cx="90" cy="64" r="44" style="fill:url(#tone);stroke:none"/></svg><strong>03 / Тон</strong><span>Передаём объём от светлого к тёмному.</span>
-</div>
-<figcaption>ФИГУРА 02 / УЧЕБНЫЙ ПРИМЕР</figcaption>
-</figure>
-<div class="lesson-pair" aria-label="Примеры с занятий">
-<article><p class="index">НАБЛЮДАЕМ ФОРМУ</p><h3>Как устроен шар</h3><p>На одном из занятий ученицы начали с построения шара. Так проще увидеть его форму, прежде чем разбирать светотень и браться за штриховку.</p></article>
-<article><p class="index">ПРИМЕНЯЕМ В КОМПОЗИЦИИ</p><h3>У каждой свой лес</h3><p>В задании «Лес» ученицы сами выбирали колорит и решали, как передать свет, объём и глубину. Тема была одна, а лес у каждой получился свой.</p></article>
-</div>
+</section>
 </div>
 </section>
 <div class="shell format-grid">
