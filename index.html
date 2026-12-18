@@ -159,7 +159,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .philosophy{margin:clamp(24px,4vw,48px) 0 20px}
 .philosophy article{border-top:1px solid #625f59;padding-top:16px}
 .philosophy h3,.format h2{margin:.35em 0;font-size:clamp(24px,3vw,40px);line-height:1.04;letter-spacing:-.006em}
-.philosophy article>p:last-child,.composition-more p{color:#e3e1dc;margin:0;max-width:62ch}
+.philosophy article>p:not(.index),.composition-more p{color:#e3e1dc;margin:0;max-width:62ch}
 .composition-more{border-block:1px solid #625f59;padding:12px 0}
 .composition-more summary{width:fit-content;cursor:pointer;font-weight:750;color:var(--accent)}
 .composition-more[open] p{padding:10px 0 3px}
@@ -170,7 +170,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .format-link{font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:.2em}
 @media(max-width:940px){.header-inner{min-height:65px;flex-wrap:wrap;gap:10px}.menu-button:not([hidden]){display:inline-flex;align-items:center}.primary{width:100%;flex-wrap:wrap;gap:2px 15px;padding-bottom:10px}.primary:not(.is-open).js-menu{display:none}.primary .header-contact{border:0;padding-inline:0}}
 @media(max-width:690px){.philosophy,.format-grid{grid-template-columns:1fr;gap:24px}}
-@media print{.philosophy article>p:last-child,.composition-more p{color:black}}
+@media print{.philosophy article>p:not(.index),.composition-more p{color:black}}
 
 .programs,.program{scroll-margin-top:100px}
 .programs>.example-label{font-size:12px}
@@ -220,6 +220,8 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
   .contact-details .phone-row{margin-top:auto;padding-top:15px}
   .contact-details #copy-status{position:absolute;inset-block-start:100%;inset-inline-start:0}
 }
+
+.philosophy article>p:not(.index)+p{margin-top:.7em}
 </style>
 </head>
 <body>
@@ -258,7 +260,9 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 <div class="shell approach-inner">
 <div class="section-heading"><div><p class="index">02 / ОБ АРТ-ЛАБОРАТОРИИ</p><h2 id="about-title">Искусство<br>видеть</h2></div><p>В «Учись Рисовать» мы опираемся на традиции академического рисунка и живописи и изучаем основы композиции. Учимся замечать, как устроена форма, как свет меняет цвет и как из отдельных наблюдений складывается собственный замысел.</p></div>
 <div class="philosophy">
-<article><p class="index">01 / ОТ ОСНОВ К СВОЕЙ РАБОТЕ</p><h3>Задачи растут вместе с учеником</h3><p>Занятия проходят по месячному абонементу, а программа рассчитана как минимум на год. После художественной школы или базового курса по рисунку и живописи в академическую программу можно включить композицию и работу над собственным замыслом. Когда группа сформирована, преподаватель подбирает задания по уровню каждого и усложняет их по мере роста.</p></article>
+<article><p class="index">01 / ОТ ОСНОВ К СВОЕЙ РАБОТЕ</p><h3>Задачи растут вместе с учеником</h3><p>Занятия проходят по месячному абонементу, а программа обучения рассчитана как минимум на год.</p>
+<p>Если ученик приходит после художественной школы или уже освоил базовый курс рисунка и живописи, в академическую программу можно включить изучение композиции и работу над собственным художественным замыслом.</p>
+<p>Даже в рамках одной группы преподаватель подбирает задания индивидуально, учитывая уровень подготовки каждого ученика и постепенно усложняя задачи по мере его профессионального роста.</p></article>
 <article><p class="index">02 / МАСТЕР И УЧЕНИК</p><h3>Личное кураторство в группе</h3><p>В группе не больше четырёх человек. Преподаватель ведёт каждого ученика: разбирает его работы, передаёт приёмы мастерства и помогает понять, над чем работать дальше. Наша задача&nbsp;— растить художников: развивать самостоятельное творческое мышление, чтобы ученик мог принимать собственные решения в рисунке и живописи.</p></article>
 </div>
 <details class="composition-more">
