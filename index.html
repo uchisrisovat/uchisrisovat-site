@@ -38,9 +38,10 @@ svg,img{display:block;max-width:100%}
 .hero{display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(22px,4vw,65px);padding-top:clamp(30px,5vw,77px);padding-bottom:clamp(32px,5vw,74px);align-items:center}
 .hero-copy{min-width:0}
 .index{color:var(--red);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-.hero h1{font-size:clamp(50px,7.7vw,125px);font-weight:900;line-height:.91;letter-spacing:-.027em;font-kerning:normal;margin:19px 0 25px}
+.hero h1{font-size:clamp(50px,7.7vw,125px);font-weight:900;line-height:.91;letter-spacing:normal;font-kerning:normal;margin:19px 0 25px}
 .hero h1 .headline-red{display:inline-block;color:var(--red)}
-.hero h1 .headline-pair{letter-spacing:.008em}
+.hero h1 .headline-line{white-space:nowrap}
+.hero h1 .headline-letter{display:inline-block;margin-inline-end:var(--pair-gap,0em)}
 .intro{max-width:38ch;text-wrap:pretty;font-size:clamp(16px,1.58vw,22px);line-height:1.47;margin-bottom:28px}
 .intro a{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--red);text-decoration-thickness:1px}
 .solid{display:inline-flex;align-items:center;gap:16px;justify-content:space-between;min-height:49px;padding:12px 16px;color:white;background:var(--red);font-weight:700;font-size:14px}
@@ -226,7 +227,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 <section class="hero shell" aria-labelledby="headline">
 <div class="hero-copy">
 <p class="index hero-index">Искусство видеть</p>
-<h1 id="headline"><span class="headline-pair">УЧ</span>ИСЬ<br><span class="headline-red">РИСО<span class="headline-pair">ВА</span>ТЬ</span></h1>
+<h1 id="headline" aria-label="Учись рисовать"><span class="headline-line"><span class="headline-letter" style="--pair-gap:0.0079em">У</span><span class="headline-letter" style="--pair-gap:-0.0806em">Ч</span><span class="headline-letter" style="--pair-gap:-0.0548em">И</span><span class="headline-letter" style="--pair-gap:-0.0422em">С</span><span class="headline-letter">Ь</span></span><br><span class="headline-line headline-red"><span class="headline-letter" style="--pair-gap:-0.047em">Р</span><span class="headline-letter" style="--pair-gap:-0.0548em">И</span><span class="headline-letter" style="--pair-gap:-0.0442em">С</span><span class="headline-letter" style="--pair-gap:-0.0558em">О</span><span class="headline-letter" style="--pair-gap:-0.0762em">В</span><span class="headline-letter" style="--pair-gap:-0.1962em">А</span><span class="headline-letter" style="--pair-gap:-0.0248em">Т</span><span class="headline-letter">Ь</span></span></h1>
 <p class="intro">Арт-лаборатория Александры Рыбиной<span class="intro-audience">для&nbsp;<a href="#course-kids">детей</a>, <a href="#course-teens">подростков</a> и&nbsp;<a href="#course-adults">взрослых</a>.</span><span class="intro-line">Учимся не только рисовать, но и видеть <span class="keep">мир по новому</span>.</span><a class="intro-about" href="#about">Об арт-лаборатории <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></p>
 <a class="solid" href="#courses">Выбрать направление <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
 </div>
