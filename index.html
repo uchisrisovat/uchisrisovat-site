@@ -26,7 +26,7 @@ svg,img{display:block;max-width:100%}
 .edition .shell{min-height:32px;font-size:10px;font-weight:700;letter-spacing:.13em}
 .header{border-bottom:1px solid var(--rule)}
 .header-inner{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:inline-flex;align-items:center;gap:12px;font-weight:900;font-size:15px;line-height:1.04;white-space:nowrap;letter-spacing:-.03em}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:900;font-size:15px;line-height:1.04;white-space:nowrap;letter-spacing:normal}
 .brand img{width:54px;height:54px;object-fit:contain;background:#111}
 .brand small{display:block;margin-top:6px;letter-spacing:.12em;font-size:8px}
 .primary{display:flex;align-items:center;gap:clamp(14px,2.4vw,37px);font-size:13px;font-weight:700}
@@ -38,7 +38,7 @@ svg,img{display:block;max-width:100%}
 .hero{display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(22px,4vw,65px);padding-top:clamp(30px,5vw,77px);padding-bottom:clamp(32px,5vw,74px);align-items:center}
 .hero-copy{min-width:0}
 .index{color:var(--red);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-.hero h1{font-size:clamp(50px,7.7vw,125px);font-weight:900;line-height:.91;letter-spacing:-.075em;margin:19px 0 25px}
+.hero h1{font-size:clamp(50px,7.7vw,125px);font-weight:900;line-height:.91;letter-spacing:.02em;font-kerning:normal;margin:19px 0 25px}
 .hero h1 span{display:inline-block;color:var(--red)}
 .intro{max-width:38ch;text-wrap:pretty;font-size:clamp(16px,1.58vw,22px);line-height:1.47;margin-bottom:28px}
 .intro a{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--red);text-decoration-thickness:1px}
@@ -52,14 +52,14 @@ svg,img{display:block;max-width:100%}
 figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;color:var(--dim)}
 .section{border-top:1px solid var(--rule);padding-block:clamp(43px,6.6vw,99px)}
 .section-heading{display:grid;grid-template-columns:1.16fr .84fr;gap:20px;align-items:end;margin-bottom:clamp(20px,3vw,40px)}
-.section-heading h2,.contact h2{font-size:clamp(36px,5.25vw,80px);font-weight:900;line-height:.96;letter-spacing:-.06em;margin-top:9px;text-wrap:balance}
+.section-heading h2,.contact h2{font-size:clamp(36px,5.25vw,80px);font-weight:900;line-height:.96;letter-spacing:normal;margin-top:9px;text-wrap:balance}
 .section-heading>p{max-width:37ch;color:var(--dim);font-size:clamp(15px,1.45vw,18px)}
 .courses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--ink)}
 .course{display:flex;flex-direction:column;min-width:0;padding:clamp(17px,2.1vw,30px)}
 .course + .course{border-left:1px solid var(--ink)}
 .course-art{min-height:145px;display:grid;place-items:center}
 .course-art svg{width:111px;height:111px}
-.course h3,.teacher h3{font-size:clamp(21px,2.3vw,33px);letter-spacing:-.045em;line-height:1.04;margin-bottom:12px;text-wrap:balance}
+.course h3,.teacher h3{font-size:clamp(21px,2.3vw,33px);letter-spacing:normal;line-height:1.04;margin-bottom:12px;text-wrap:balance}
 .course p,.teacher p{font-size:15px;color:var(--dim);line-height:1.47;margin-bottom:18px}
 .course-action{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:47px;margin-top:auto;border-top:1px solid var(--rule);padding-top:9px;font-size:14px;font-weight:700}
 .course-action span{color:var(--red);font-size:22px;line-height:1}
@@ -85,7 +85,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .results{margin:12px 0;color:var(--dim);font-size:13px;min-height:20px}
 .days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .day{border:1px solid var(--rule);padding:16px 18px}
-.day h3{font-size:22px;font-weight:800;letter-spacing:-.04em}
+.day h3{font-size:22px;font-weight:800;letter-spacing:normal}
 .day ul{list-style:none;padding:0}
 .slot{display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--rule);margin-top:7px;padding-top:8px;font-variant-numeric:tabular-nums}
 .slot>div:last-child{text-align:right}
@@ -156,7 +156,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .philosophy,.format-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
 .philosophy{margin:clamp(24px,4vw,48px) 0 20px}
 .philosophy article{border-top:1px solid #625f59;padding-top:16px}
-.philosophy h3,.format h2{margin:.35em 0;font-size:clamp(24px,3vw,40px);line-height:1.04;letter-spacing:-.04em}
+.philosophy h3,.format h2{margin:.35em 0;font-size:clamp(24px,3vw,40px);line-height:1.04;letter-spacing:normal}
 .philosophy article>p:last-child,.composition-more p{color:#e3e1dc;margin:0;max-width:62ch}
 .composition-more{border-block:1px solid #625f59;padding:12px 0}
 .composition-more summary{width:fit-content;cursor:pointer;font-weight:750;color:var(--accent)}
@@ -174,7 +174,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .programs>.example-label{font-size:12px}
 .program-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px)}
 .program{border-top:1px solid #625f59;padding-top:14px;min-width:0}
-.program h4{margin:0 0 14px;font-size:clamp(22px,2.7vw,36px);line-height:1.08;letter-spacing:-.04em}
+.program h4{margin:0 0 14px;font-size:clamp(22px,2.7vw,36px);line-height:1.08;letter-spacing:normal}
 .program h4 span{color:var(--accent);font-size:.64em;letter-spacing:0}
 .program dl{margin:0}
 .program dl>div{border-top:1px solid #625f59;padding-block:11px}
@@ -186,7 +186,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .filters button[aria-expanded="true"]{color:white;background:var(--ink);border-color:var(--ink)}
 .filters button[aria-expanded="true"]:focus-visible{outline-color:var(--red)}
 .schedule-format{margin-top:16px;border:1px solid var(--ink);padding:clamp(16px,2.4vw,27px);max-width:680px}
-.schedule-format h3{margin:0 0 .45em;font-size:clamp(22px,3vw,32px);line-height:1.08;letter-spacing:-.04em}
+.schedule-format h3{margin:0 0 .45em;font-size:clamp(22px,3vw,32px);line-height:1.08;letter-spacing:normal}
 .schedule-format p{margin:.3em 0;max-width:60ch}
 .schedule-format strong{font-weight:800}
 .schedule-format .group-contact{margin-top:.25em}
@@ -202,6 +202,13 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .brand-caption{font-size:var(--brand-caption-size);font-weight:400;line-height:1;letter-spacing:0}
 @media(max-width:690px){.brand{--brand-size:43px}}
 @media(max-width:355px){.brand{--brand-size:37px;--brand-caption-size:10px}}
+
+@supports (font-size:1cqw){
+  .hero-copy{container-type:inline-size}
+  .hero h1{font-size:min(clamp(50px,7.7vw,125px),16.5cqw)}
+  @media(max-width:850px){.hero h1{font-size:min(clamp(43px,8.35vw,76px),16.5cqw)}}
+  @media(max-width:690px){.hero h1{font-size:min(clamp(44px,13vw,84px),16.5cqw)}}
+}
 </style>
 </head>
 <body>
