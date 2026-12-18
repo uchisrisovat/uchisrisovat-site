@@ -211,6 +211,15 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
   @media(max-width:850px){.hero h1{font-size:min(clamp(43px,8.35vw,76px),16.5cqw)}}
   @media(max-width:690px){.hero h1{font-size:min(clamp(44px,13vw,84px),16.5cqw)}}
 }
+
+@media(min-width:691px){
+  .contact-inner{align-items:stretch}
+  .contact-heading,.contact-details{display:flex;flex-direction:column;align-items:flex-start}
+  .contact-heading{justify-content:space-between}
+  .contact-details{position:relative}
+  .contact-details .phone-row{margin-top:auto;padding-top:15px}
+  .contact-details #copy-status{position:absolute;inset-block-start:100%;inset-inline-start:0}
+}
 </style>
 </head>
 <body>
@@ -330,10 +339,10 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 <article class="teacher" id="nadezhda"><svg viewBox="0 0 120 120" aria-hidden="true"><g fill="#c80010"><path d="M60 5 108 32.5V87.5L60 115 12 87.5V32.5Z"/></g><g fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M60 5 108 87.5H12Z"/></g></svg><div><span class="index">Преподаватель</span><h3>Надежда Войнова</h3><p>Художник, член Союза художников России.</p></div></article>
 </div>
 </section>
-<section class="contact" id="contacts">
+<section class="contact" id="contacts" aria-labelledby="contact-title">
 <div class="shell contact-inner">
-<div><p class="index">05 / КОНТАКТЫ</p><h2>Приходите<br>рисовать</h2></div>
-<div><p>Звенигород, ул. Фрунзе, 29, первый этаж</p><p class="contact-help">Вход со стороны улицы Красная Гора.</p><p class="inquiry-context" id="inquiry-context" tabindex="-1" hidden></p><p class="contact-help">По телефону можно уточнить, есть ли место в группе и как записаться на первое занятие.</p><div class="phone-row"><a id="phone" href="tel:+79299656055" aria-label="Позвонить в студию: +7 (929) 965-60-55">+7 (929) 965-60-55</a><button type="button" id="copy" hidden>Скопировать</button></div><p id="copy-status" role="status"></p></div>
+<div class="contact-heading"><p class="index">05 / КОНТАКТЫ</p><h2 id="contact-title">Учись<br>рисовать</h2></div>
+<div class="contact-details"><p>Звенигород, ул. Фрунзе, 29, первый этаж</p><p class="contact-help">Вход со стороны улицы Красная Гора.</p><p class="inquiry-context" id="inquiry-context" tabindex="-1" hidden></p><p class="contact-help">По телефону можно уточнить, есть ли место в группе и как записаться на первое занятие.</p><div class="phone-row"><a id="phone" href="tel:+79299656055" aria-label="Позвонить в студию: +7 (929) 965-60-55">+7 (929) 965-60-55</a><button type="button" id="copy" hidden>Скопировать</button></div><p id="copy-status" role="status"></p></div>
 </div>
 </section>
 </main>
