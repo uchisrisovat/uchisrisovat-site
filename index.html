@@ -182,6 +182,14 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .program dd{margin:0;color:#e3e1dc;font-size:15px;line-height:1.5}
 @media(max-width:760px){.program-grid{grid-template-columns:1fr;gap:22px}.program dd{max-width:65ch}}
 @media print{.program dd{color:black}.program dl>div{break-inside:avoid}}
+
+.filters button[aria-expanded="true"]{color:white;background:var(--ink);border-color:var(--ink)}
+.filters button[aria-expanded="true"]:focus-visible{outline-color:var(--red)}
+.schedule-format{margin-top:16px;border:1px solid var(--ink);padding:clamp(16px,2.4vw,27px);max-width:680px}
+.schedule-format h3{margin:0 0 .45em;font-size:clamp(22px,3vw,32px);line-height:1.08;letter-spacing:-.04em}
+.schedule-format p{margin:.3em 0;max-width:60ch}
+.schedule-format strong{font-weight:800}
+.schedule-format .group-contact{margin-top:.25em}
 </style>
 </head>
 <body>
@@ -267,8 +275,9 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 </section>
 </div>
 <section class="section shell" id="schedule">
-<div class="section-heading"><div><p class="index">03 / РАСПИСАНИЕ</p><h2>Дни и время</h2></div><p>Абонемент рассчитан на месяц. Там, где указана цена, она приведена за одно занятие.</p></div>
-<div class="filters" id="filters" role="group" aria-label="Фильтр по возрасту" hidden><button type="button" data-filter="all" aria-pressed="true">Все группы</button><button type="button" data-filter="kids" aria-pressed="false">Дети</button><button type="button" data-filter="teens" aria-pressed="false">Подростки</button><button type="button" data-filter="adults" aria-pressed="false">Взрослые</button></div>
+<div class="section-heading"><div><p class="index">03 / РАСПИСАНИЕ</p><h2>Дни и время</h2></div><p>Абонемент на групповые занятия оформляется на месяц. В расписании указана стоимость одного занятия.</p></div>
+<div class="filters" id="filters" role="group" aria-label="Выбор группы или формата занятий" hidden><button type="button" data-filter="all" aria-pressed="true">Все группы</button><button type="button" data-filter="kids" aria-pressed="false">Дети</button><button type="button" data-filter="teens" aria-pressed="false">Подростки</button><button type="button" data-filter="adults" aria-pressed="false">Взрослые</button><button type="button" data-format="individual" aria-expanded="false" aria-controls="schedule-individual">Индивидуальные занятия</button><button type="button" data-format="workshops" aria-expanded="false" aria-controls="schedule-workshops">Мастер-классы</button></div>
+<div id="schedule-groups">
 <p class="results" id="result-count" role="status"></p>
 <div class="days"><article class="day"><h3>Вторник</h3><ul><li class="slot" data-kind="adults"><div><strong>13:30–16:00</strong><span>Взрослые · 1В</span></div><div><strong>3 250 ₽</strong><span>2,5 часа</span></div></li><li class="slot" data-kind="kids"><div><strong>16:30–18:00</strong><span>Дети · 1Д</span></div><div><strong>2 500 ₽</strong><span>1,5 часа</span></div></li></ul></article><article class="day"><h3>Среда</h3><ul><li class="slot" data-kind="kids"><div><strong>16:30–18:00</strong><span>Дети · 2Д</span></div><div><strong>2 500 ₽</strong><span>1,5 часа</span></div></li></ul></article><article class="day"><h3>Четверг</h3><ul><li class="slot" data-kind="teens"><div><strong>16:00–18:00</strong><span>Подростки · 1П</span></div><div><strong>2 500 ₽</strong><span>2 часа</span></div></li><li class="slot" data-kind="teens"><div><strong>18:00–20:00</strong><span>Подростки · 2П</span></div><div><strong>2 500 ₽</strong><span>2 часа</span></div></li></ul></article><article class="day"><h3>Суббота</h3><ul><li class="slot" data-kind="teens"><div><strong>12:00–14:00</strong><span>Подростки · 3П</span></div><div><strong>2 500 ₽</strong><span>2 часа</span></div></li><li class="slot slot-feature" data-kind="kids" id="saturday-kids">
     <div><strong>14:15–15:45</strong><span>Дети 8–13 лет · 3Д</span></div>
@@ -277,6 +286,21 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
     <a class="group-contact" href="#contacts">Уточнить наличие мест <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div>
     </li></ul></article></div>
 <p class="draft-note">Расписание и цены в макете предварительные. Для субботней группы 3Д цену пока не указываем.</p>
+</div>
+<article id="schedule-individual" class="schedule-format" aria-labelledby="schedule-individual-title">
+<h3 id="schedule-individual-title">Индивидуальные занятия</h3>
+<p>Дни и время согласуем отдельно.</p>
+<p><strong>5 000 ₽ за час</strong> индивидуального занятия или разовой консультации.</p>
+<a class="group-contact" href="#contacts">Договориться о времени</a>
+</article>
+<article id="schedule-workshops" class="schedule-format" aria-labelledby="schedule-workshops-title">
+<h3 id="schedule-workshops-title">Мастер-классы</h3>
+<p>Раз в месяц, по субботам. Начало в <strong>16:30</strong>.</p>
+<p>Занятие длится 2–3 часа в зависимости от темы. В группе 4 человека.</p>
+<p><strong>5 000 ₽ с человека</strong>. Материалы входят в стоимость.</p>
+<p>Ближайшие даты опубликуем здесь.</p>
+<a class="group-contact" href="#contacts">Узнать о ближайшем мастер-классе</a>
+</article>
 </section>
 <section class="section shell team" id="teachers">
 <div class="section-heading"><div><p class="index">04 / КОМАНДА</p><h2>Кто ведёт занятия</h2></div></div>
@@ -314,11 +338,27 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 
   const filters = document.getElementById('filters');
   const count = document.getElementById('result-count');
-  const buttons = Array.from(filters.querySelectorAll('button'));
+  const buttons = Array.from(filters.querySelectorAll('[data-filter]'));
+  const formats = Array.from(filters.querySelectorAll('[data-format]'));
+  const scheduleGroups = document.getElementById('schedule-groups');
+  let previousGroup = 'all';
+  let expandedFormat = null;
+  function displayFormat(kind) {
+    expandedFormat = kind;
+    scheduleGroups.hidden = Boolean(kind);
+    for (const button of formats) {
+      const active = button.dataset.format === kind;
+      button.setAttribute('aria-expanded', String(active));
+      document.getElementById(button.getAttribute('aria-controls')).hidden = !active;
+    }
+    if (kind) for (const button of buttons) button.setAttribute('aria-pressed', 'false');
+  }
   const slots = Array.from(document.querySelectorAll('.slot'));
   const days = Array.from(document.querySelectorAll('.day'));
   const writtenCounts = {1:'1 группа',2:'2 группы',3:'3 группы',4:'4 группы'};
   function select(kind) {
+    previousGroup = kind;
+    displayFormat(null);
     let n=0;
     for(const button of buttons) button.setAttribute('aria-pressed',String(button.dataset.filter === kind));
     for(const slot of slots) {
@@ -331,7 +371,10 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
   filters.hidden = false;
   filters.addEventListener('click',e => {
     const button=e.target.closest('button');
-    if(button) select(button.dataset.filter);
+    if (!button) return;
+    if (button.dataset.filter) select(button.dataset.filter);
+    else if (button.dataset.format === expandedFormat) select(previousGroup);
+    else if (button.dataset.format) displayFormat(button.dataset.format);
   });
   document.querySelectorAll('[data-select]').forEach(a => a.addEventListener('click',e => {
     if(e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
