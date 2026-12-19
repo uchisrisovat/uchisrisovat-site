@@ -185,12 +185,12 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 .program dl>div{border-top:1px solid #625f59;padding-block:11px}
 .program dt{font-weight:750;margin:0 0 2px}
 .program dd{margin:0;color:#e3e1dc;font-size:15px;line-height:1.5}
-#drawing-program .program-notes{border-top:1px solid #625f59;padding-top:11px;color:#e3e1dc;font-size:15px;line-height:1.5},#painting-program .program-notes{border-top:1px solid #625f59;padding-top:11px;color:#e3e1dc;font-size:15px;line-height:1.5}
-#drawing-program .program-notes p{margin:0},#painting-program .program-notes p{margin:0}
-#drawing-program .program-notes p+p{margin-top:.7em},#painting-program .program-notes p+p{margin-top:.7em}
+#drawing-program .program-notes, #painting-program .program-notes{border-top:1px solid #625f59;padding-top:11px;color:#e3e1dc;font-size:15px;line-height:1.5}
+#drawing-program .program-notes p, #painting-program .program-notes p{margin:0}
+#drawing-program .program-notes p+p, #painting-program .program-notes p+p{margin-top:.7em}
 #composition-program .program-intro{margin:0 0 14px;color:#e3e1dc;font-size:15px;line-height:1.5}
-#drawing-program dd p{margin:0},#composition-program dd p{margin:0}
-#drawing-program dd p+p{margin-top:.7em},#composition-program dd p+p{margin-top:.7em}
+#drawing-program dd p, #composition-program dd p{margin:0}
+#drawing-program dd p+p, #composition-program dd p+p{margin-top:.7em}
 @media(max-width:760px){.program-grid{grid-template-columns:1fr;gap:22px}.program dd{max-width:65ch}}
 @media print{.program dd{color:black}.program dl>div{break-inside:avoid}}
 
