@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#f7f6f2">
 <meta name="description" content="Арт-лаборатория Александры Рыбиной в Звенигороде. Рисование для детей, подростков и взрослых.">
 <title>Учись Рисовать | Черновик сайта арт-лаборатории</title>
@@ -269,6 +269,8 @@ body:has(.studio-dialog[open]){overflow:hidden}
 .studio-gallery-process{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (min-width:601px) and (max-width:760px){.studio-gallery-process{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.studio-gallery-process{grid-template-columns:1fr}}
+
+.studio-video{display:block;width:min(100%,420px);height:auto;max-width:100%;background:var(--ink)}
 </style>
 </head>
 <body>
@@ -433,6 +435,8 @@ body:has(.studio-dialog[open]){overflow:hidden}
       <img src="/assets/studio/studio-6.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Работа над рисунком гипсовой головы">
       <img src="/assets/studio/studio-7.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Два рисунка гипсовой призмы с разных точек зрения">
     </div>
+    <h3 class="studio-gallery-subtitle">Раскладные портреты</h3>
+    <video class="studio-video" width="512" height="682" controls muted playsinline preload="none" poster="/assets/studio/portrety-poster.jpg" aria-label="Раскладные портреты: видео с занятия"><source src="/assets/studio/portrety.mp4" type="video/mp4">Ваш браузер не поддерживает воспроизведение видео.</video>
     <a class="studio-program-link" href="#about">Программа обучения <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
   </div>
 </dialog>
@@ -451,6 +455,7 @@ body:has(.studio-dialog[open]){overflow:hidden}
       document.getElementById("studio-gallery-title").focus({preventScroll:true});
       studioDialog.scrollTop=0;
     });
+    studioDialog.addEventListener('close',()=>studioDialog.querySelector('video')?.pause());
     studioDialog.querySelector('.studio-dialog-close').addEventListener('click',()=>studioDialog.close());
     studioDialog.addEventListener('click',e=>{if(e.target===studioDialog){const r=studioDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)studioDialog.close();}});
     studioDialog.querySelector('.studio-program-link').addEventListener('click',()=>studioDialog.close());
