@@ -240,6 +240,21 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 }
 
 .philosophy article>p:not(.index)+p{margin-top:.7em}
+
+/* Studio photographs: open from the hero without leaving the main page. */
+.intro-about .arrow{color:var(--red)}
+.studio-dialog{box-sizing:border-box;width:min(960px,calc(100% - 32px));max-width:none;max-height:calc(100% - 32px);max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--ink);background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.studio-dialog::backdrop{background:rgba(19,19,19,.78)}
+body:has(.studio-dialog[open]){overflow:hidden}
+.studio-dialog-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,3vw,30px);background:var(--paper);border-bottom:1px solid var(--rule)}
+.studio-dialog-head h2{margin:0;font-size:clamp(20px,4.7vw,32px);line-height:1.15;letter-spacing:-.02em}
+.studio-dialog-close{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border:1px solid var(--red);color:var(--red);background:transparent;font-size:32px;line-height:1}
+.studio-dialog-body{padding:clamp(16px,3vw,30px)}
+.studio-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:12px}
+.studio-gallery img{display:block;width:100%;height:auto;max-width:100%}
+.studio-program-link{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:.2em}
+.studio-program-link .arrow{color:var(--red)}
+@media(max-width:600px){.studio-dialog{width:calc(100% - 20px);max-height:calc(100% - 20px);max-height:calc(100dvh - 20px)}.studio-gallery{grid-template-columns:1fr;gap:12px}}
 </style>
 </head>
 <body>
@@ -389,9 +404,36 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 </div>
 </section>
 </main>
+<dialog class="studio-dialog" id="studio-gallery-dialog" aria-labelledby="studio-gallery-title">
+  <header class="studio-dialog-head"><h2 id="studio-gallery-title">Об арт-лаборатории</h2><button type="button" class="studio-dialog-close" aria-label="Закрыть фотографии" autofocus>×</button></header>
+  <div class="studio-dialog-body">
+    <div class="studio-gallery">
+      <img src="/assets/studio/studio-1.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Мольберты и натюрморты в арт-лаборатории">
+      <img src="/assets/studio/studio-2.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Интерьер арт-лаборатории с арочным окном и картинами">
+      <img src="/assets/studio/studio-3.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Зона отдыха с картинами и столиком">
+    </div>
+    <a class="studio-program-link" href="#about">Программа обучения <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+  </div>
+</dialog>
 <footer class="shell footer"><strong>УЧИСЬ РИСОВАТЬ</strong><span>Черновик сайта / версия 03</span><a href="#main">В начало</a></footer>
 <script>
 (() => {
+  const studioDialog=document.getElementById('studio-gallery-dialog');
+  const studioLink=document.querySelector('.intro-about');
+  if(studioDialog && studioLink && typeof studioDialog.showModal==='function'){
+    studioLink.setAttribute('aria-haspopup','dialog');
+    studioLink.setAttribute('aria-controls',studioDialog.id);
+    studioLink.addEventListener('click',e=>{
+      if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+      e.preventDefault();
+      studioDialog.showModal();
+      studioDialog.scrollTop=0;
+    });
+    studioDialog.querySelector('.studio-dialog-close').addEventListener('click',()=>studioDialog.close());
+    studioDialog.addEventListener('click',e=>{if(e.target===studioDialog){const r=studioDialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)studioDialog.close();}});
+    studioDialog.querySelector('.studio-program-link').addEventListener('click',()=>studioDialog.close());
+  }
+
   const menu = document.getElementById('menu-button');
   const nav = document.getElementById('primary');
   menu.hidden = false;
