@@ -274,6 +274,20 @@ body:has(.studio-dialog[open]){overflow:hidden}
 
 .studio-gallery-interior{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:600px){.studio-gallery-interior{grid-template-columns:1fr}}
+
+/* Programme and studio philosophy have separate entry points. */
+.program-heading{display:block}
+.program-accessible-heading{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.program .composition-more{margin-top:12px}
+.studio-about-copy{margin:0 0 24px;color:var(--ink);font-size:16px;line-height:1.55}
+.studio-about-title{font-size:clamp(28px,4vw,48px);line-height:1.04;letter-spacing:-.02em;color:var(--red);margin:0 0 14px}
+.studio-about-copy .about-intro{max-width:72ch;color:var(--ink);font-size:inherit}
+.studio-about-copy .philosophy{margin:24px 0 0;gap:24px}
+.studio-about-copy .philosophy article{border-color:var(--rule)}
+.studio-about-copy .philosophy .index{color:var(--ink)}
+.studio-about-copy .philosophy h3{color:var(--red);font-size:clamp(22px,2.7vw,32px);line-height:1.12}
+.studio-about-copy .philosophy article>p:not(.index){color:var(--ink)}
+.studio-interior-title{border-top:1px solid var(--rule);padding-top:18px}
 </style>
 </head>
 <body>
@@ -310,25 +324,9 @@ body:has(.studio-dialog[open]){overflow:hidden}
 </section>
 <section class="approach" id="about" aria-labelledby="about-title">
 <div class="shell approach-inner">
-<div class="section-heading"><div><p class="index">02 / ОБ АРТ-ЛАБОРАТОРИИ</p><h2 id="about-title">Искусство<br>видеть</h2></div><div class="about-intro">
-<p>Рисование начинается с&nbsp;умения видеть. Понимать, как устроена форма, замечать тончайшие изменения цвета и&nbsp;света, находить закономерности в&nbsp;окружающем мире.</p>
-<p>В&nbsp;арт-лаборатории «Учись Рисовать» мы опираемся на&nbsp;традиции академического искусства, развиваем наблюдательность, пространственное и&nbsp;образное мышление.</p>
-<p>Нам важно не&nbsp;только научить человека рисовать, но&nbsp;и&nbsp;помочь ему увидеть мир по-новому.</p>
-</div></div>
-<div class="philosophy">
-<article><p class="index">01 / ОТ ОСНОВ К СВОЕЙ РАБОТЕ</p><h3>Задачи растут вместе с&nbsp;учеником</h3><p>Занятия проходят по&nbsp;месячному абонементу, а&nbsp;программа обучения рассчитана как минимум на&nbsp;год.</p>
-<p>Обучение строится на&nbsp;последовательном освоении художественных дисциплин, от&nbsp;простых задач к&nbsp;более сложным.</p>
-<p>В&nbsp;рамках одной группы преподаватель подбирает задания с&nbsp;учётом уровня подготовки каждого ученика. По&nbsp;мере освоения академических основ в&nbsp;программу могут включаться задания по&nbsp;композиции и&nbsp;работа над&nbsp;собственным художественным замыслом.</p></article>
-<article><p class="index">02 / МАСТЕР И УЧЕНИК</p><h3>Внимание к&nbsp;каждому</h3><p>Занятия проходят в&nbsp;малых группах, что позволяет преподавателю уделять внимание каждому ученику, подробно разбирать работы, объяснять профессиональные художественные приёмы и&nbsp;давать обратную связь на&nbsp;каждом этапе обучения.</p>
-<p>Нам важно, чтобы ученик не&nbsp;просто следовал указаниям преподавателя, а&nbsp;понимал принципы изобразительного искусства, учился самостоятельно анализировать свои работы и&nbsp;принимать художественные решения.</p></article>
-</div>
-<details class="composition-more">
-<summary>Подробнее о&nbsp;композиции</summary>
-<p>Композиция объединяет отдельные элементы изображения в&nbsp;единое целое. Изучая её закономерности, мы учимся организовывать пространство листа, выделять главное и&nbsp;второстепенное, работать с&nbsp;ритмом, масштабом, пропорциями, цветом и&nbsp;тональными отношениями.</p>
-<p>Одна и&nbsp;та&nbsp;же&nbsp;тема может получить совершенно разные художественные решения. Экспериментируя с&nbsp;линией, пятном и&nbsp;формой, художник находит наиболее выразительный способ воплощения своей идеи.</p>
-</details>
+<div class="section-heading program-heading"><div><p class="index">02 / ПРОГРАММА</p><h2 id="about-title">Что изучаем</h2></div></div>
 <section class="programs" id="lesson-examples" aria-labelledby="lesson-examples-title">
-<h3 class="index example-label" id="lesson-examples-title">Примеры с занятий</h3>
+<h3 class="program-accessible-heading" id="lesson-examples-title">Уровни обучения</h3>
 <div class="program-grid">
 <article class="program" id="drawing-program" aria-labelledby="drawing-program-title">
 <h4 id="drawing-program-title"><span>01 /</span> Рисунок</h4>
@@ -364,6 +362,11 @@ body:has(.studio-dialog[open]){overflow:hidden}
 <dl><div><dt>Начальный уровень</dt><dd><p>Дети знакомятся с&nbsp;линией и&nbsp;пятном как самостоятельными средствами художественной выразительности, изучают текстуры, фактуры и&nbsp;взаимодействие простых форм.</p><p>Взрослые знакомятся с&nbsp;оверлеппингом (приёмом наложения и&nbsp;перекрытия форм), изучают принципы организации композиционного пространства.</p></dd></div>
 <div><dt>Средний уровень</dt><dd><p>Делаем несколько эскизов на&nbsp;одну тему. Меняем форму, цвет и&nbsp;ритм, чтобы найти наиболее выразительное решение.</p></dd></div>
 <div><dt>Продвинутый уровень</dt><dd><p>Развиваем авторские идеи от&nbsp;первых эскизов до&nbsp;завершённого произведения, в&nbsp;том числе в&nbsp;интерьерной живописи.</p><p>В&nbsp;детскую программу дополнительно включаются сюжетные композиции, разработка художественных образов и&nbsp;создание персонажей.</p></dd></div></dl>
+<details class="composition-more">
+<summary>Подробнее о&nbsp;композиции</summary>
+<p>Композиция объединяет отдельные элементы изображения в&nbsp;единое целое. Изучая её закономерности, мы учимся организовывать пространство листа, выделять главное и&nbsp;второстепенное, работать с&nbsp;ритмом, масштабом, пропорциями, цветом и&nbsp;тональными отношениями.</p>
+<p>Одна и&nbsp;та&nbsp;же&nbsp;тема может получить совершенно разные художественные решения. Экспериментируя с&nbsp;линией, пятном и&nbsp;формой, художник находит наиболее выразительный способ воплощения своей идеи.</p>
+</details>
 </article>
 </div>
 </section>
@@ -426,6 +429,22 @@ body:has(.studio-dialog[open]){overflow:hidden}
 <dialog class="studio-dialog" id="studio-gallery-dialog" aria-labelledby="studio-gallery-title">
   <header class="studio-dialog-head"><h2 id="studio-gallery-title" tabindex="-1" autofocus>Об арт-лаборатории</h2><button type="button" class="studio-dialog-close" aria-label="Закрыть фотографии"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></header>
   <div class="studio-dialog-body">
+    <section class="studio-about-copy" aria-label="Подход к обучению">
+      <h3 class="studio-about-title">Искусство видеть</h3>
+      <div class="about-intro">
+<p>Рисование начинается с&nbsp;умения видеть. Понимать, как устроена форма, замечать тончайшие изменения цвета и&nbsp;света, находить закономерности в&nbsp;окружающем мире.</p>
+<p>В&nbsp;арт-лаборатории «Учись Рисовать» мы опираемся на&nbsp;традиции академического искусства, развиваем наблюдательность, пространственное и&nbsp;образное мышление.</p>
+<p>Нам важно не&nbsp;только научить человека рисовать, но&nbsp;и&nbsp;помочь ему увидеть мир по-новому.</p>
+      </div>
+<div class="philosophy">
+<article><p class="index">01 / ОТ ОСНОВ К СВОЕЙ РАБОТЕ</p><h3>Задачи растут вместе с&nbsp;учеником</h3><p>Занятия проходят по&nbsp;месячному абонементу, а&nbsp;программа обучения рассчитана как минимум на&nbsp;год.</p>
+<p>Обучение строится на&nbsp;последовательном освоении художественных дисциплин, от&nbsp;простых задач к&nbsp;более сложным.</p>
+<p>В&nbsp;рамках одной группы преподаватель подбирает задания с&nbsp;учётом уровня подготовки каждого ученика. По&nbsp;мере освоения академических основ в&nbsp;программу могут включаться задания по&nbsp;композиции и&nbsp;работа над&nbsp;собственным художественным замыслом.</p></article>
+<article><p class="index">02 / МАСТЕР И УЧЕНИК</p><h3>Внимание к&nbsp;каждому</h3><p>Занятия проходят в&nbsp;малых группах, что позволяет преподавателю уделять внимание каждому ученику, подробно разбирать работы, объяснять профессиональные художественные приёмы и&nbsp;давать обратную связь на&nbsp;каждом этапе обучения.</p>
+<p>Нам важно, чтобы ученик не&nbsp;просто следовал указаниям преподавателя, а&nbsp;понимал принципы изобразительного искусства, учился самостоятельно анализировать свои работы и&nbsp;принимать художественные решения.</p></article>
+</div>
+    </section>
+    <h3 class="studio-gallery-subtitle studio-interior-title">Интерьер</h3>
     <div class="studio-gallery studio-gallery-interior">
       <img src="/assets/studio/studio-3.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Зона отдыха с картинами и столиком">
       <img src="/assets/studio/studio-2.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Интерьер арт-лаборатории с арочным окном и картинами">
