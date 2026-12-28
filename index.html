@@ -248,7 +248,9 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 body:has(.studio-dialog[open]){overflow:hidden}
 .studio-dialog-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,3vw,30px);background:var(--paper);border-bottom:1px solid var(--rule)}
 .studio-dialog-head h2{margin:0;font-size:clamp(20px,4.7vw,32px);line-height:1.15;letter-spacing:-.02em}
-.studio-dialog-close{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border:1px solid var(--red);color:var(--red);background:transparent;font-size:32px;line-height:1}
+.studio-dialog-close{appearance:none;-webkit-appearance:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:40px;min-width:40px;max-width:40px;min-height:40px;max-height:40px;aspect-ratio:1/1;padding:0;margin:0;border:1px solid var(--red);border-radius:0;color:var(--red);background:transparent;line-height:1;outline:none}
+.studio-dialog-close:focus-visible{outline:none;border-width:2px}
+.studio-dialog-close svg{display:block;width:18px;height:18px;flex:0 0 18px;pointer-events:none}
 .studio-dialog-body{padding:clamp(16px,3vw,30px)}
 .studio-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:12px}
 .studio-gallery img{display:block;width:100%;height:auto;max-width:100%}
@@ -405,7 +407,7 @@ body:has(.studio-dialog[open]){overflow:hidden}
 </section>
 </main>
 <dialog class="studio-dialog" id="studio-gallery-dialog" aria-labelledby="studio-gallery-title">
-  <header class="studio-dialog-head"><h2 id="studio-gallery-title">Об арт-лаборатории</h2><button type="button" class="studio-dialog-close" aria-label="Закрыть фотографии" autofocus>×</button></header>
+  <header class="studio-dialog-head"><h2 id="studio-gallery-title" tabindex="-1" autofocus>Об арт-лаборатории</h2><button type="button" class="studio-dialog-close" aria-label="Закрыть фотографии"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></header>
   <div class="studio-dialog-body">
     <div class="studio-gallery">
       <img src="/assets/studio/studio-1.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Мольберты и натюрморты в арт-лаборатории">
@@ -427,6 +429,7 @@ body:has(.studio-dialog[open]){overflow:hidden}
       if(e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
       e.preventDefault();
       studioDialog.showModal();
+      document.getElementById("studio-gallery-title").focus({preventScroll:true});
       studioDialog.scrollTop=0;
     });
     studioDialog.querySelector('.studio-dialog-close').addEventListener('click',()=>studioDialog.close());
