@@ -271,6 +271,9 @@ body:has(.studio-dialog[open]){overflow:hidden}
 @media(max-width:600px){.studio-gallery-process{grid-template-columns:1fr}}
 
 .studio-video{display:block;width:min(100%,420px);height:auto;max-width:100%;background:var(--ink)}
+
+.studio-gallery-interior{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){.studio-gallery-interior{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -423,10 +426,9 @@ body:has(.studio-dialog[open]){overflow:hidden}
 <dialog class="studio-dialog" id="studio-gallery-dialog" aria-labelledby="studio-gallery-title">
   <header class="studio-dialog-head"><h2 id="studio-gallery-title" tabindex="-1" autofocus>Об арт-лаборатории</h2><button type="button" class="studio-dialog-close" aria-label="Закрыть фотографии"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></header>
   <div class="studio-dialog-body">
-    <div class="studio-gallery">
-      <img src="/assets/studio/studio-1.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Мольберты и натюрморты в арт-лаборатории">
-      <img src="/assets/studio/studio-2.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Интерьер арт-лаборатории с арочным окном и картинами">
+    <div class="studio-gallery studio-gallery-interior">
       <img src="/assets/studio/studio-3.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Зона отдыха с картинами и столиком">
+      <img src="/assets/studio/studio-2.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Интерьер арт-лаборатории с арочным окном и картинами">
     </div>
     <h3 class="studio-gallery-subtitle">На занятиях</h3>
     <div class="studio-gallery studio-gallery-process">
