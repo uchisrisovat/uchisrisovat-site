@@ -258,6 +258,12 @@ body:has(.studio-dialog[open]){overflow:hidden}
 .studio-program-link{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:.2em}
 .studio-program-link .arrow{color:var(--red)}
 @media(max-width:600px){.studio-dialog{width:calc(100% - 20px);max-height:calc(100% - 20px);max-height:calc(100dvh - 20px)}.studio-gallery{grid-template-columns:1fr;gap:12px}}
+
+/* Clear hierarchy in the dark programme section. */
+@media screen{
+  .approach .index,.approach .program h4 span{color:var(--paper)}
+  .approach h2,.approach .philosophy h3,.approach .program h4,.approach .painting-track h5{color:var(--accent)}
+}
 </style>
 </head>
 <body>
