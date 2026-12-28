@@ -248,6 +248,7 @@ figcaption{font-size:9px;min-height:32px;font-weight:800;letter-spacing:.1em;col
 body:has(.studio-dialog[open]){overflow:hidden}
 .studio-dialog-head{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,3vw,30px);background:var(--paper);border-bottom:1px solid var(--rule)}
 .studio-dialog-head h2{margin:0;font-size:clamp(20px,4.7vw,32px);line-height:1.15;letter-spacing:-.02em}
+.studio-dialog-head h2:focus{outline:none;box-shadow:none;-webkit-tap-highlight-color:transparent}
 .studio-dialog-close{appearance:none;-webkit-appearance:none;box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex:0 0 40px;width:40px;height:40px;min-width:40px;max-width:40px;min-height:40px;max-height:40px;aspect-ratio:1/1;padding:0;margin:0;border:1px solid var(--red);border-radius:0;color:var(--red);background:transparent;line-height:1;outline:none}
 .studio-dialog-close:focus-visible{outline:none;border-width:2px}
 .studio-dialog-close svg{display:block;width:18px;height:18px;flex:0 0 18px;pointer-events:none}
