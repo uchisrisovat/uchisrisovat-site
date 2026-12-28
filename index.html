@@ -264,6 +264,11 @@ body:has(.studio-dialog[open]){overflow:hidden}
   .approach .index,.approach .program h4 span{color:var(--paper)}
   .approach h2,.approach .philosophy h3,.approach .program h4,.approach .painting-track h5{color:var(--accent)}
 }
+
+.studio-gallery-subtitle{margin:26px 0 12px;font-size:clamp(18px,2.2vw,24px);line-height:1.2;letter-spacing:-.01em}
+.studio-gallery-process{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (min-width:601px) and (max-width:760px){.studio-gallery-process{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.studio-gallery-process{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -420,6 +425,13 @@ body:has(.studio-dialog[open]){overflow:hidden}
       <img src="/assets/studio/studio-1.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Мольберты и натюрморты в арт-лаборатории">
       <img src="/assets/studio/studio-2.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Интерьер арт-лаборатории с арочным окном и картинами">
       <img src="/assets/studio/studio-3.jpg" width="1100" height="1100" loading="lazy" decoding="async" alt="Зона отдыха с картинами и столиком">
+    </div>
+    <h3 class="studio-gallery-subtitle">На занятиях</h3>
+    <div class="studio-gallery studio-gallery-process">
+      <img src="/assets/studio/studio-4.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Рисунок драпировки на мольберте рядом с натурной постановкой">
+      <img src="/assets/studio/studio-5.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Рисунок гипсового орнамента и учебная постановка">
+      <img src="/assets/studio/studio-6.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Работа над рисунком гипсовой головы">
+      <img src="/assets/studio/studio-7.jpg" width="1100" height="1467" loading="lazy" decoding="async" alt="Два рисунка гипсовой призмы с разных точек зрения">
     </div>
     <a class="studio-program-link" href="#about">Программа обучения <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
   </div>
