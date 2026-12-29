@@ -294,6 +294,11 @@ body:has(.studio-dialog[open]){overflow:hidden}
 .composition-teens-copy p{margin:0}
 .composition-teens-copy p+p{margin-top:.7em}
 @media print{.composition-teens-copy{color:black}}
+
+.schedule-back{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-bottom:12px;font-size:15px;font-weight:700;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:.2em;color:var(--ink)}
+.schedule-back .arrow{color:var(--red)}
+.schedule-back:hover{color:var(--red)}
+@media print{.schedule-back{display:none}}
 </style>
 </head>
 <body>
@@ -413,6 +418,7 @@ body:has(.studio-dialog[open]){overflow:hidden}
 </div>
 </section>
 <section class="section shell" id="schedule">
+<a class="schedule-back" href="#courses"><svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 8H2M7 3L2 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>К&nbsp;направлениям</a>
 <div class="section-heading"><div><p class="index">03 / РАСПИСАНИЕ</p><h2>Дни и время</h2></div><p>Абонемент на групповые занятия оформляется на месяц. В расписании указана стоимость одного занятия.</p></div>
 <div class="filters" id="filters" role="group" aria-label="Выбор группы или формата занятий" hidden><button type="button" data-filter="all" aria-pressed="true">Все группы</button><button type="button" data-filter="kids" aria-pressed="false">Дети</button><button type="button" data-filter="teens" aria-pressed="false">Подростки</button><button type="button" data-filter="adults" aria-pressed="false">Взрослые</button><button type="button" data-format="individual" aria-expanded="false" aria-controls="schedule-individual">Индивидуальные занятия</button><button type="button" data-format="workshops" aria-expanded="false" aria-controls="schedule-workshops">Мастер-классы</button></div>
 <div id="schedule-groups">
